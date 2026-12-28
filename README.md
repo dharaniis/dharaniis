@@ -41,8 +41,8 @@ Full-stack portfolio and blog platform with CRUD capabilities built with React, 
 ## GitHub Activity
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=dharaniis&show_icons=true&hide_border=true&theme=github_dark" alt="Dharani I S GitHub Stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dharaniis&layout=compact&hide_border=true&theme=github_dark" alt="Top Languages" height="165" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=dharaniis&theme=github_dark" alt="Dharani I S GitHub Activity" height="165" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=dharaniis&theme=github_dark" alt="Top Languages" height="165" />
 </p>
 
 ---
