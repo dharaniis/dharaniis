@@ -34,7 +34,7 @@ Production-style self-hosted infrastructure on Proxmox VE and Debian LXCs manage
 - Runs a full observability stack with Prometheus, Grafana, Loki, Grafana Alloy, Node Exporter, cAdvisor, Blackbox Exporter, and PVE/SNMP exporters.
 
 ### [Arjun Site](https://github.com/dharaniis/arjun-site)
-Full-stack portfolio and blog platform with CRUD capabilities built with React, TypeScript, Node.js, Express, Prisma ORM, and PostgreSQL, deployed across Vercel, Render, and Supabase.
+Full-stack portfolio and blog platform with CRUD capabilities built with React, TypeScript, Node.js, Express, Prisma ORM, and PostgreSQL, deployed across Vercel, Render, and Supabase
 
 ---
 
